@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Changer</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        .images {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        #leftImage {
+            width: 300px;
+            height: 500px;
+            object-fit: cover;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+
+        #rightImage {
+            width: 280px;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="images">
+        <img id="leftImage"
+             src="./Door.webp"
+             onclick="changeImage()">
+
+        <img id="rightImage" src="./Sammy.gif">
+    </div>
+
+    <script>
+
+        function changeImage() {
+
+            document.getElementById("leftImage").src =
+                "./Birthday.png"
+            
+            
+        }
+    </script>
+
+</body>
+</html>
